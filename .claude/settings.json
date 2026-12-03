@@ -6,7 +6,9 @@
       "PowerShell(try { $r = Invoke-WebRequest -Uri http://localhost:3000/home-preview -UseBasicParsing -TimeoutSec 20; \"STATUS: $\\($r.StatusCode\\)\"; $r.Content | Out-File -Encoding utf8 $env:TEMP\\\\home-preview.html } catch { \"ERROR: $\\($_.Exception.Message\\)\" })",
       "PowerShell(try { $img = Invoke-WebRequest -Uri \"http://localhost:3000/_next/image?url=https%3A%2F%2Ffegcrymnvukdglzffeja.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2FMilestones%2FTripti%2520Journey%25202024.jpeg&w=1200&q=75\" -UseBasicParsing -TimeoutSec 20; \"IMAGE STATUS: $\\($img.StatusCode\\)  TYPE: $\\($img.Headers['Content-Type']\\)  BYTES: $\\($img.RawContentLength\\)\" } catch { \"IMAGE ERROR: $\\($_.Exception.Message\\)\" })",
       "PowerShell(try { $r = Invoke-WebRequest -Uri http://localhost:3000/home-preview -UseBasicParsing -TimeoutSec 20; \"home-preview STATUS: $\\($r.StatusCode\\)\" } catch { \"DEV SERVER DOWN: $\\($_.Exception.Message\\)\" })",
-      "PowerShell(npx eslint app/page.tsx app/home-old/page.tsx components/home-preview 2>&1)"
+      "PowerShell(npx eslint app/page.tsx app/home-old/page.tsx components/home-preview 2>&1)",
+      "PowerShell(npx eslint components/journey/ClosingCTA.tsx 2>&1)",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri http://localhost:3000/journey -UseBasicParsing -TimeoutSec 20; \"journey STATUS: $\\($r.StatusCode\\)\"; $hasFix = $r.Content -match 'href=\"/museum\"'; \"links to /museum: $hasFix\"; $stillBroken = $r.Content -match 'href=\"/collections\"'; \"still links to /collections: $stillBroken\" } catch { \"ERROR: $\\($_.Exception.Message\\)\" })"
     ]
   }
 }

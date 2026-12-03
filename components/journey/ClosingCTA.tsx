@@ -15,9 +15,8 @@ export function ClosingCTA() {
         where that journey continues — as a digital museum, a learning space,
         and a growing community for collectors of every age.
       </p>
-      {/* TODO: confirm final route once Collections/Exhibits is live */}
       <Link
-        href="/collections"
+        href="/museum"
         className="inline-block bg-heritage-blue text-white px-8 py-3 rounded-full font-medium hover:bg-heritage-blue/90 transition-colors"
       >
         Explore the Digital Museum
