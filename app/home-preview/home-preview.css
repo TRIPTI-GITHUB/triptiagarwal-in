@@ -1,0 +1,69 @@
+/**
+ * Design tokens scoped to /home-preview only, via the .hp-scope class
+ * wrapping the page. Nothing here touches app/globals.css or the
+ * site-wide @theme - these variables only resolve inside an element
+ * carrying the .hp-scope class, so they have zero effect on any other
+ * route even though Next.js may bundle this file globally.
+ *
+ * Cream/charcoal/gold reuse the exact hex values already used site-wide
+ * (brand-cream/brand-charcoal/brand-gold in globals.css) so the preview
+ * doesn't clash with the surrounding global Header/Footer. Sage green
+ * is new, per this redesign's palette. "-text" variants are solid,
+ * darker tones (not a simple opacity of the base color) chosen so
+ * small text set in them clears WCAG AA (4.5:1) against every one of
+ * this page's backgrounds, including the lightest (ivory/sage-tint,
+ * ~0.85-0.88 relative luminance) - the undarkened gold/sage only reach
+ * ~3:1, fine for borders/icons (which need 3:1) but not for text.
+ */
+.hp-scope {
+  --hp-cream: #faf7f2;
+  --hp-ivory: #f2ede3;
+  --hp-sage-tint: #f0f2ec;
+  --hp-white: #ffffff;
+  --hp-border: #e6dfd0;
+
+  --hp-charcoal: #2d2d2d;
+  --hp-charcoal-70: #4a4a4a;
+  --hp-charcoal-50: #656565;
+
+  --hp-gold: #b08d57;
+  --hp-gold-text: #836238;
+
+  --hp-sage: #87976f;
+  --hp-sage-text: #5c6b49;
+
+  background-color: var(--hp-cream);
+  color: var(--hp-charcoal);
+}
+
+.hp-scope :focus-visible {
+  outline: 2px solid var(--hp-gold-text);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+@keyframes hp-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hp-scope .hp-animate-in {
+  animation: hp-fade-up 0.7s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hp-scope *,
+  .hp-scope *::before,
+  .hp-scope *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
