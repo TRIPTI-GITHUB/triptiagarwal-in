@@ -13,7 +13,7 @@ const base =
 
 /**
  * CtaButton
- * Shared call-to-action pill for /home-preview, styled with the
+ * Shared call-to-action pill for the homepage, styled with the
  * page's own scoped tokens rather than the site-wide Button component
  * (which uses the global brand-teal/brand-gold palette). Renders a
  * plain anchor for an in-page "#id" scroll target, and next/link for

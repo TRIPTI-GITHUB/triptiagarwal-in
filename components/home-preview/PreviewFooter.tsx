@@ -2,9 +2,9 @@ import { siteConfig } from "@/components/home-preview/siteConfig";
 
 /**
  * PreviewFooter
- * Light closing band for the /home-preview redesign itself - separate
- * from the site's global <Footer/> (rendered by the root layout below
- * this on every route, untouched by this work).
+ * Light closing band for the homepage itself - separate from the
+ * site's global <Footer/> (rendered by the root layout below this on
+ * every route, untouched by this work).
  */
 export function PreviewFooter() {
   return (
@@ -15,9 +15,6 @@ export function PreviewFooter() {
         </p>
         <p className="text-sm italic mt-1" style={{ color: "var(--hp-charcoal-70)" }}>
           {siteConfig.tagline}
-        </p>
-        <p className="text-xs mt-6" style={{ color: "var(--hp-charcoal-50)" }}>
-          {siteConfig.footer.note}
         </p>
       </div>
     </footer>

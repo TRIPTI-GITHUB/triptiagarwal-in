@@ -1,12 +1,12 @@
 /**
- * Design tokens scoped to /home-preview only, via the .hp-scope class
+ * Design tokens scoped to the homepage only, via the .hp-scope class
  * wrapping the page. Nothing here touches app/globals.css or the
  * site-wide @theme - these variables only resolve inside an element
  * carrying the .hp-scope class, so they have zero effect on any other
  * route even though Next.js may bundle this file globally.
  *
  * Cream/charcoal/gold reuse the exact hex values already used site-wide
- * (brand-cream/brand-charcoal/brand-gold in globals.css) so the preview
+ * (brand-cream/brand-charcoal/brand-gold in globals.css) so the homepage
  * doesn't clash with the surrounding global Header/Footer. Sage green
  * is new, per this redesign's palette. "-text" variants are solid,
  * darker tones (not a simple opacity of the base color) chosen so

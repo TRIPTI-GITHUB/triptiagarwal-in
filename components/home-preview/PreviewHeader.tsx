@@ -2,10 +2,10 @@ import { siteConfig } from "@/components/home-preview/siteConfig";
 
 /**
  * PreviewHeader
- * Light, in-page brand bar for the /home-preview redesign itself -
- * separate from the site's global <Header/> (rendered by the root
- * layout above this on every route, untouched by this work). Plain
- * anchor links, no client-side JS needed for in-page scrolling.
+ * Light, in-page brand bar for the homepage itself - separate from
+ * the site's global <Header/> (rendered by the root layout above this
+ * on every route, untouched by this work). Plain anchor links, no
+ * client-side JS needed for in-page scrolling.
  */
 export function PreviewHeader() {
   return (

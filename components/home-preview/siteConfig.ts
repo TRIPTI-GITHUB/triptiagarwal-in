@@ -1,17 +1,17 @@
 /**
  * siteConfig
  * Single source of truth for every piece of copy, link, and image path
- * used across /home-preview. Edit values here - the brand name in
- * particular is defined ONCE (siteConfig.brandName) and every
- * component imports it rather than hardcoding the string, so renaming
- * the brand later means changing one line.
+ * used on the homepage ("/", app/page.tsx). Edit values here - the
+ * brand name in particular is defined ONCE (siteConfig.brandName) and
+ * every component imports it rather than hardcoding the string, so
+ * renaming the brand later means changing one line.
  *
  * Images that come from a live database table (exhibit covers, blog
  * cover photos, the profile photo) are intentionally left out of this
- * file - they're fetched fresh from Supabase in app/home-preview/page.tsx
- * so they always reflect whatever is actually published, and passed
- * down as props. Only the handful of real images with no backing
- * table (the Milestones archive photos) are referenced here directly.
+ * file - they're fetched fresh from Supabase in app/page.tsx so they
+ * always reflect whatever is actually published, and passed down as
+ * props. Only the handful of real images with no backing table (the
+ * Milestones archive photos) are referenced here directly.
  */
 
 export interface NavAnchor {
@@ -136,9 +136,5 @@ export const siteConfig = {
       { label: "Subscribe", href: "#", comingSoon: true },
       { label: "Join", href: "#", comingSoon: true },
     ] satisfies LinkConfig[],
-  },
-
-  footer: {
-    note: "This is a private design preview of a redesigned homepage — not linked from the live site navigation.",
   },
 };

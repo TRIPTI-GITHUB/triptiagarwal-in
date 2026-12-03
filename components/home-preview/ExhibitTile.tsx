@@ -16,7 +16,7 @@ const TYPE_LABELS: Record<Exhibit["type"], string> = {
 
 /**
  * ExhibitTile
- * /home-preview's own exhibit tile - same real data as the site-wide
+ * The homepage's own exhibit tile - same real data as the site-wide
  * ExhibitCard, but rendered with next/image (sized srcset, lazy by
  * default) instead of a plain <img>, and styled with this page's
  * scoped tokens instead of the global brand palette.
